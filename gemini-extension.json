@@ -1,0 +1,13 @@
+{
+  "name": "baseball-tracker",
+  "version": "1.0.0",
+  "description": "Ask about your velocity, bat speed and sprint trends, your games' box scores and your team's roster. Your own Baseball Tracker data, read-only; connect with a one-time code from the Baseball Tracker app. By Adelyons.",
+  "mcpServers": {
+    "baseballtracker": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/baseballtracker/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
